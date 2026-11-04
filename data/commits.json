@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-03T14:26:10Z",
+  "generated": "2026-11-04T14:40:52Z",
   "user": "santihdzs",
   "mock": false,
   "languages": [
@@ -35,7 +35,7 @@
     {"name":"water-distribution","lang":5,"primary":"jupyter notebook"}
   ],
   "commits": [
-    [19,"e6b789bbfa28b4ecc6212e45ecaaa0293528b65f",1793684207,804,716,46,"final polish"],
+    [19,"4c82e191495d5b1ca484e6633b44d5a3c04775b8",1793684207,805,717,46,"final polish"],
     [19,"6d88016e5dc89e9d77d64bc67d6b36edcd30d452",1793678282,1,1,2,"fit performance table to page width"],
     [19,"a2fbc73ca6ef781a69c081c2ef055a9ea8865af4",1793677279,205,26,7,"add presentation"],
     [19,"921e69c12967de187aee3071553f494bc898fd66",1793672264,16,7,4,"report: hyper-heuristic section and number fixes"],
